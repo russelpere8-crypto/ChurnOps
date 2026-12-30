@@ -62,6 +62,9 @@ La variable cible est `Churn` :
 
 ---
 
+## 🎬 Project Demo 2
+
+
 ![FastAPI Demo](docs/images/FastApi.png)
 
 
