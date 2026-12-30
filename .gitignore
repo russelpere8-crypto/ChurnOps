@@ -1,0 +1,23 @@
+@'
+mlflow.db
+*.db
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+mlruns/
+.idea/
+.vscode/
+
+# Données locales
+data/raw/*
+data/processed/*
+
+# Ignorer les artefacts sauf ceux nécessaires à la publication
+artifacts/*
+!artifacts/logistic_regression_final.joblib
+!artifacts/model_selection.json
+!artifacts/final_model_comparison.csv
+!artifacts/best_thresholds.json
+!artifacts/threshold_comparison.csv
+'@ | Set-Content .gitignore

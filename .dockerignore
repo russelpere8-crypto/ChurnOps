@@ -1,0 +1,14 @@
+﻿.venv/
+.idea/
+.git/
+.github/
+__pycache__/
+*.pyc
+mlruns/
+mlflow.db
+data/
+notebooks/
+tests/
+docs/
+.env
+*.ipynb
