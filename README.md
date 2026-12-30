@@ -13,7 +13,7 @@ Une plateforme de bout en bout pour analyser le comportement des clients, prédi
 ## 🎬 Project Demo
 
 
-https://github.com/user-attachments/assets/fcca190d-f3e5-4137-989c-3c7c49f33925
+https://github.com/user-attachments/assets/6e99de77-c31a-45ff-ac91-19a37deeccf0
 
 
 ## 📌 Présentation du projet
