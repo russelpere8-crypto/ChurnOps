@@ -68,7 +68,9 @@ La variable cible est `Churn` :
 ![MLflow Demo](docs/images/MLflow.png)
 
 
-![Training Demo](docs/images/TrainingRuns.png)
+
+<img width="1366" height="728" alt="TrainingRun" src="https://github.com/user-attachments/assets/5e172e37-5e61-4556-b85d-12ede157e980" />
+
 
 
 ## 📊 1. Dataset et compréhension des données
