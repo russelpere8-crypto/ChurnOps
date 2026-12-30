@@ -10,21 +10,13 @@ Une plateforme de bout en bout pour analyser le comportement des clients, prédi
 
 ---
 
-## 📌 Présentation du projet
-
-
-
-
 ## 🎬 Project Demo
 
 
-
-![ChurnOps Demo](docs/images/ChurnOps.gif)
-
+https://github.com/user-attachments/assets/fcca190d-f3e5-4137-989c-3c7c49f33925
 
 
-
-
+## 📌 Présentation du projet
 
 **ChurnOps** est un projet de Machine Learning Engineering et de MLOps consacré à la prédiction du désabonnement client (*Customer Churn Prediction*).
 
