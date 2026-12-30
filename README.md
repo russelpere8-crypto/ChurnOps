@@ -1,4 +1,4 @@
-# 🚀 ChurnOps — Plateforme MLOps de prédiction du désabonnement client
+#  ChurnOps — Plateforme MLOps de prédiction du désabonnement client
 
 <p align="center">
 
@@ -11,6 +11,20 @@ Une plateforme de bout en bout pour analyser le comportement des clients, prédi
 ---
 
 ## 📌 Présentation du projet
+
+
+
+
+## 🎬 Project Demo
+
+Watch the full ChurnOps demonstration:
+
+▶️ [Click here to watch the ChurnOps demo](docs/images/ChurnOps.mp4)
+
+
+
+
+
 
 **ChurnOps** est un projet de Machine Learning Engineering et de MLOps consacré à la prédiction du désabonnement client (*Customer Churn Prediction*).
 
