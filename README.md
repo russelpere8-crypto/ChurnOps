@@ -17,6 +17,8 @@ Une plateforme de bout en bout pour analyser le comportement des clients, prédi
 
 ## 🎬 Project Demo
 
+
+
 ![ChurnOps Demo](docs/images/ChurnOps.gif)
 
 
