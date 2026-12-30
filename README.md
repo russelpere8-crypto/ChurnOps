@@ -62,18 +62,6 @@ La variable cible est `Churn` :
 
 ---
 
-## 🎬 Project Demo 2
-
-
-![FastAPI Demo](docs/images/FastApi.png)
-
-
-![MLflow Demo](docs/images/MLflow.png)
-
-
-
-<img width="1366" height="728" alt="TrainingRun" src="https://github.com/user-attachments/assets/5e172e37-5e61-4556-b85d-12ede157e980" />
-
 
 
 ## 📊 1. Dataset et compréhension des données
@@ -551,13 +539,11 @@ ChurnOps/
 
 ### Exécutions d'entraînement
 
-![Runs d'entraînement](docs/images/TrainingRuns.png)
 
-### Vidéo de démonstration
 
-🎬 [Voir la démonstration complète de ChurnOps](docs/images/ChurnOps.mp4)
+<img width="1366" height="728" alt="TrainingRun" src="https://github.com/user-attachments/assets/5e172e37-5e61-4556-b85d-12ede157e980" />
 
----
+
 
 ## 🛠️ 14. Technologies utilisées
 
