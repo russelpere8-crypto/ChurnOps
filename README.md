@@ -62,13 +62,13 @@ La variable cible est `Churn` :
 
 ---
 
-![ChurnOps Demo](docs/images/FastApi.png)
+![FastAPI Demo](docs/images/FastApi.png)
 
 
-(docs/images/MLflow.png)
+![MLflow Demo](docs/images/MLflow.png)
 
 
-(docs/images/TrainingRuns.png)
+![Training Demo](docs/images/TrainingRuns.png)
 
 
 ## 📊 1. Dataset et compréhension des données
